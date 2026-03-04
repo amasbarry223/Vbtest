@@ -1,0 +1,207 @@
+// ============================================================
+// Blasira - Référentiel des lieux (villes, quartiers, universités)
+// Mali - public et privé confondus, tagués par sector
+// ============================================================
+
+import type { Place } from "./types"
+
+const BAMAKO_ID = "place_bamako"
+
+// Villes (hors Bamako déjà présent comme district/ville)
+export const MALI_PLACES: Place[] = [
+  // ---- Villes ----
+  { id: "place_bamako", label: "Bamako", kind: "city", synonyms: ["bko"] },
+  { id: "place_koulikoro", label: "Koulikoro", kind: "city", synonyms: [] },
+  { id: "place_segou", label: "Segou", kind: "city", synonyms: [] },
+  { id: "place_sikasso", label: "Sikasso", kind: "city", synonyms: [] },
+  { id: "place_mopti", label: "Mopti", kind: "city", synonyms: [] },
+  { id: "place_kayes", label: "Kayes", kind: "city", synonyms: [] },
+  { id: "place_gao", label: "Gao", kind: "city", synonyms: [] },
+  { id: "place_tombouctou", label: "Tombouctou", kind: "city", synonyms: ["Timbuktu"] },
+  { id: "place_kidal", label: "Kidal", kind: "city", synonyms: [] },
+  { id: "place_fana", label: "Fana", kind: "city", synonyms: [] },
+  { id: "place_bougouni", label: "Bougouni", kind: "city", synonyms: [] },
+  { id: "place_kati", label: "Kati", kind: "city", synonyms: [] },
+
+  // ---- Quartiers / districts (Bamako) ----
+  { id: "place_kalaban_coro", label: "Kalaban Coro", kind: "district", cityId: BAMAKO_ID, synonyms: ["Kalaban"] },
+  { id: "place_aci2000", label: "ACI 2000", kind: "district", cityId: BAMAKO_ID, synonyms: ["ACI"] },
+  { id: "place_centre_ville_bamako", label: "Centre-ville Bamako", kind: "district", cityId: BAMAKO_ID, synonyms: ["Centre-ville", "Centre ville"] },
+  { id: "place_badalabougou", label: "Badalabougou", kind: "district", cityId: BAMAKO_ID, synonyms: [] },
+  { id: "place_hamdallaye", label: "Hamdallaye", kind: "district", cityId: BAMAKO_ID, synonyms: [] },
+  { id: "place_lafiabougou", label: "Lafiabougou", kind: "district", cityId: BAMAKO_ID, synonyms: [] },
+  { id: "place_magnambougou", label: "Magnambougou", kind: "district", cityId: BAMAKO_ID, synonyms: [] },
+  { id: "place_sogoniko", label: "Sogoniko", kind: "district", cityId: BAMAKO_ID, synonyms: ["Gare Sogoniko", "Sogoniko gare"] },
+
+  // ---- Universités (public) ----
+  {
+    id: "place_univ_bamako",
+    label: "Université de Bamako",
+    kind: "university",
+    cityId: BAMAKO_ID,
+    sector: "public",
+    synonyms: ["Univ Bamako", "Universite de Bamako", "UB"],
+  },
+  {
+    id: "place_usttb",
+    label: "USTTB (Université des Sciences, des Techniques et des Technologies de Bamako)",
+    kind: "university",
+    cityId: BAMAKO_ID,
+    sector: "public",
+    synonyms: ["USTTB", "Université USTTB", "Sciences Techniques Bamako"],
+  },
+  {
+    id: "place_ensup",
+    label: "ENSUP (École Normale Supérieure)",
+    kind: "university",
+    cityId: BAMAKO_ID,
+    sector: "public",
+    synonyms: ["ENSUP", "Ecole Normale Superieure"],
+  },
+  {
+    id: "place_ipr_ifra",
+    label: "IPR/IFRA (Institut Polytechnique Rural, Katibougou)",
+    kind: "university",
+    cityId: "place_koulikoro",
+    sector: "public",
+    synonyms: ["IPR IFRA", "Katibougou", "IPR/IFRA", "Institut polytechnique rural"],
+  },
+  {
+    id: "place_univ_segou",
+    label: "Université de Ségou",
+    kind: "university",
+    cityId: "place_segou",
+    sector: "public",
+    synonyms: ["Universite de Segou", "Univ Segou"],
+  },
+  {
+    id: "place_ulshb",
+    label: "ULSHB (Université des Lettres et des Sciences Humaines de Bamako)",
+    kind: "university",
+    cityId: BAMAKO_ID,
+    sector: "public",
+    synonyms: ["ULSHB", "Lettres Sciences Humaines", "FLSH"],
+  },
+  {
+    id: "place_usjpb",
+    label: "USJPB (Université des Sciences Juridiques et Politiques de Bamako)",
+    kind: "university",
+    cityId: BAMAKO_ID,
+    sector: "public",
+    synonyms: ["USJPB", "Sciences juridiques politiques", "FSJP"],
+  },
+  {
+    id: "place_usjpg",
+    label: "USJPG (Université des Sciences Sociales et de Gestion de Bamako)",
+    kind: "university",
+    cityId: BAMAKO_ID,
+    sector: "public",
+    synonyms: ["USJPG", "Sciences sociales gestion", "FSEG"],
+  },
+  {
+    id: "place_eni",
+    label: "ENI-ABT (École Nationale d’Ingénieurs Abderhamane Baba Touré)",
+    kind: "university",
+    cityId: BAMAKO_ID,
+    sector: "public",
+    synonyms: ["ENI", "Ecole Nationale Ingenieurs"],
+  },
+  {
+    id: "place_isfra",
+    label: "ISFRA (Institut Supérieur de Formation et de Recherche Appliquée)",
+    kind: "university",
+    cityId: BAMAKO_ID,
+    sector: "public",
+    synonyms: ["ISFRA"],
+  },
+  {
+    id: "place_infss",
+    label: "INFSS (Institut National de Formation en Sciences de la Santé)",
+    kind: "university",
+    cityId: BAMAKO_ID,
+    sector: "public",
+    synonyms: ["INFSS", "Sciences de la sante"],
+  },
+  {
+    id: "place_iug",
+    label: "IUG (Institut Universitaire de Gestion)",
+    kind: "university",
+    cityId: BAMAKO_ID,
+    sector: "public",
+    synonyms: ["IUG", "Institut Universitaire Gestion"],
+  },
+
+  // ---- Universités (privé) ----
+  {
+    id: "place_iam",
+    label: "IAM (Institut Africain de Management)",
+    kind: "university",
+    cityId: BAMAKO_ID,
+    sector: "private",
+    synonyms: ["IAM Bamako", "Institut Africain Management"],
+  },
+  {
+    id: "place_ufhob",
+    label: "UFHOB-Mali (Université Félix Houphouët Boigny Mali)",
+    kind: "university",
+    cityId: BAMAKO_ID,
+    sector: "private",
+    synonyms: ["UFHOB", "Universite Felix Houphouet Boigny"],
+  },
+  {
+    id: "place_esiau",
+    label: "ESIAU (École Supérieure d’Ingénierie d’Architecture et d’Urbanisme)",
+    kind: "university",
+    cityId: BAMAKO_ID,
+    sector: "private",
+    synonyms: ["ESIAU", "Architecture Urbanisme"],
+  },
+  {
+    id: "place_esg",
+    label: "ESG (École Supérieure de Gestion)",
+    kind: "university",
+    cityId: BAMAKO_ID,
+    sector: "private",
+    synonyms: ["ESG Bamako"],
+  },
+  {
+    id: "place_esgic",
+    label: "ESGIC (École Supérieure de Gestion d’Informatique et de Comptabilité)",
+    kind: "university",
+    cityId: BAMAKO_ID,
+    sector: "private",
+    synonyms: ["ESGIC", "Gestion Informatique Comptabilite"],
+  },
+  {
+    id: "place_cesigem",
+    label: "CESIGEM (Centre d’Études Supérieures en Informatique, Gestion et Marketing)",
+    kind: "university",
+    cityId: BAMAKO_ID,
+    sector: "private",
+    synonyms: ["CESIGEM"],
+  },
+  {
+    id: "place_cumbu",
+    label: "CUMBU (Centre Universitaire Mandé Bukari)",
+    kind: "university",
+    cityId: BAMAKO_ID,
+    sector: "private",
+    synonyms: ["CUMBU", "Mande Bukari"],
+  },
+  {
+    id: "place_ecole_dentaire",
+    label: "École Dentaire de Bamako",
+    kind: "university",
+    cityId: BAMAKO_ID,
+    sector: "private",
+    synonyms: ["Ecole Dentaire"],
+  },
+  {
+    id: "place_cfbf",
+    label: "CFBF (Centre de Formation en Banque et Micro Finance)",
+    kind: "university",
+    cityId: BAMAKO_ID,
+    sector: "private",
+    synonyms: ["CFBF", "Banque Micro Finance"],
+  },
+]
